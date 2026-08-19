@@ -1,0 +1,270 @@
+.riwaaz-footer {
+  position: relative;
+  background: #11100e;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.footer-top-line {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d4af37,
+    transparent
+  );
+}
+
+.footer-main {
+  padding: 80px 0 65px;
+}
+
+.footer-brand h2 {
+  margin: 0 0 20px;
+  font-family: Georgia, serif;
+  font-size: 31px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.footer-brand h2 span {
+  color: #d4af37;
+  font-style: italic;
+}
+
+.footer-brand p {
+  max-width: 380px;
+  margin-bottom: 25px;
+  color: #a9a59d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-socials a {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 50%;
+  color: #d4af37;
+  transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #11100e;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.2);
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  position: relative;
+  margin: 0 0 25px;
+  color: #ffffff;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.footer-links h4::after,
+.footer-contact h4::after {
+  content: "";
+  display: block;
+  width: 35px;
+  height: 1px;
+  margin-top: 10px;
+  background: #d4af37;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links a {
+  width: fit-content;
+  margin-bottom: 12px;
+  color: #aaa69e;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #d4af37;
+  transform: translateX(5px);
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+  color: #aaa69e;
+  font-size: 14px;
+}
+
+.contact-item svg {
+  flex-shrink: 0;
+  color: #d4af37;
+}
+
+.newsletter {
+  margin-top: 25px;
+}
+
+.newsletter p {
+  margin-bottom: 10px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.newsletter-box {
+  display: flex;
+  width: 100%;
+  max-width: 350px;
+  height: 45px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.newsletter-box input {
+  width: 100%;
+  padding: 0 14px;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.newsletter-box input::placeholder {
+  color: #77736c;
+}
+
+.newsletter-box button {
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: #d4af37;
+  color: #11100e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-box button:hover {
+  background: #f0cc5a;
+}
+
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.footer-bottom {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #77736c;
+  font-size: 12px;
+}
+
+.footer-policy {
+  display: flex;
+  gap: 22px;
+}
+
+.footer-policy a {
+  color: #77736c;
+  font-size: 12px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-policy a:hover {
+  color: #d4af37;
+}
+
+@media (max-width: 991px) {
+
+  .footer-main {
+    padding: 65px 0 50px;
+    row-gap: 45px;
+  }
+
+  .footer-brand {
+    padding-right: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .footer-main {
+    padding: 55px 20px 40px;
+    row-gap: 40px;
+  }
+
+  .footer-brand h2 {
+    font-size: 27px;
+  }
+
+  .footer-links h4,
+  .footer-contact h4 {
+    margin-bottom: 20px;
+  }
+
+  .footer-bottom {
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-policy {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .footer-main {
+    padding: 50px 15px 35px;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+  }
+
+  .footer-socials a {
+    width: 37px;
+    height: 37px;
+  }
+
+  .newsletter-box {
+    max-width: 100%;
+  }
+
+  .footer-bottom {
+    padding: 20px 15px;
+  }
+}

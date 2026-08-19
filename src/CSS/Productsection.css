@@ -1,0 +1,291 @@
+.product-section {
+  padding: 100px 0;
+  background: #faf9f6;
+}
+
+.product-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.section-subtitle {
+  margin: 0 0 12px;
+  color: #b08a24;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.product-heading h2 {
+  margin: 0;
+  color: #191714;
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 4vw, 52px);
+  font-weight: 500;
+}
+
+.section-description {
+  max-width: 550px;
+  margin: 15px auto 20px;
+  color: #77716a;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.heading-line {
+  position: relative;
+  width: 90px;
+  height: 1px;
+  margin: 25px auto 0;
+  background: #d4af37;
+}
+
+.heading-line::before,
+.heading-line::after {
+  content: "";
+  position: absolute;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border: 1px solid #d4af37;
+  transform: rotate(45deg);
+  background: #faf9f6;
+}
+
+.heading-line::before {
+  left: -5px;
+}
+
+.heading-line::after {
+  right: -5px;
+}
+
+.product-card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #eee9df;
+  transition: all 0.4s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(212, 175, 55, 0.45);
+  box-shadow: 0 20px 45px rgba(38, 30, 18, 0.12);
+}
+
+.product-image-box {
+  position: relative;
+  width: 100%;
+  height: 390px;
+  overflow: hidden;
+  background: #f4f1eb;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.06);
+}
+
+.product-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 6px 11px;
+  background: #d4af37;
+  color: #17130c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #4d4740;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.wishlist-btn:hover {
+  background: #d4af37;
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+.quick-view {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -55px;
+  display: flex;
+  justify-content: center;
+  transition: all 0.4s ease;
+}
+
+.product-card:hover .quick-view {
+  bottom: 15px;
+}
+
+.quick-view button {
+  padding: 10px 24px;
+  border: none;
+  background: rgba(20, 18, 15, 0.92);
+  color: #ffffff;
+  font-size: 12px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quick-view button:hover {
+  background: #d4af37;
+  color: #17130c;
+}
+
+.product-info {
+  padding: 20px 18px 18px;
+}
+
+.product-rating {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  color: #d4af37;
+  margin-bottom: 8px;
+}
+
+.product-rating span {
+  margin-left: 5px;
+  color: #999;
+  font-size: 11px;
+}
+
+.product-info h3 {
+  margin: 0 0 16px;
+  color: #24211e;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product-price {
+  margin: 0;
+  color: #17130f;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bag-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border: 1px solid #d4af37;
+  background: transparent;
+  color: #9b781d;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bag-btn:hover {
+  background: #d4af37;
+  color: #17130c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+
+  .product-section {
+    padding: 75px 0;
+  }
+
+  .product-image-box {
+    height: 360px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .product-section {
+    padding: 65px 0;
+  }
+
+  .product-heading {
+    margin-bottom: 40px;
+  }
+
+  .product-heading h2 {
+    font-size: 35px;
+  }
+
+  .section-description {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+
+  .product-image-box {
+    height: 400px;
+  }
+}
+
+@media (max-width: 575px) {
+
+  .product-section {
+    padding: 55px 12px;
+  }
+
+  .product-heading h2 {
+    font-size: 31px;
+  }
+
+  .section-subtitle {
+    font-size: 10px;
+    letter-spacing: 3px;
+  }
+
+  .product-image-box {
+    height: 430px;
+  }
+
+  .product-info {
+    padding: 18px 15px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+  }
+
+  .product-price {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,274 @@
+.video-section {
+  position: relative;
+  width: 100%;
+  height: 88vh;
+  min-height: 600px;
+  overflow: hidden;
+  background: #0d0c0b;
+}
+
+.luxury-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(8, 7, 6, 0.82) 0%,
+      rgba(8, 7, 6, 0.55) 38%,
+      rgba(8, 7, 6, 0.18) 75%,
+      rgba(8, 7, 6, 0.35) 100%
+    );
+}
+
+.video-overlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(8, 7, 6, 0.7),
+    transparent 35%
+  );
+}
+
+.video-content {
+  position: relative;
+  z-index: 2;
+  width: min(650px, 90%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 8%;
+  color: #ffffff;
+  animation: contentReveal 1.2s ease forwards;
+}
+
+.video-subtitle {
+  margin-bottom: 18px;
+  color: #d4af37;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+.video-content h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 6vw, 82px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -2px;
+}
+
+.video-content h1 span {
+  display: block;
+  color: #d4af37;
+  font-style: italic;
+}
+
+.video-description {
+  max-width: 480px;
+  margin: 25px 0 32px;
+  color: #e4e0d8;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.video-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.gold-btn,
+.outline-btn {
+  min-width: 170px;
+  padding: 14px 25px;
+  border-radius: 3px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.gold-btn {
+  border: 1px solid #d4af37;
+  background: #d4af37;
+  color: #11100e;
+}
+
+.gold-btn:hover {
+  background: transparent;
+  color: #d4af37;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.outline-btn {
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background: transparent;
+  color: #ffffff;
+}
+
+.outline-btn:hover {
+  border-color: #d4af37;
+  color: #d4af37;
+  transform: translateY(-3px);
+}
+
+.scroll-indicator {
+  position: absolute;
+  z-index: 3;
+  right: 45px;
+  bottom: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+}
+
+.scroll-indicator span {
+  width: 1px;
+  height: 55px;
+  background: linear-gradient(
+    to bottom,
+    #d4af37,
+    transparent
+  );
+  animation: scrollLine 1.8s infinite;
+}
+
+.scroll-indicator p {
+  margin: 0;
+  writing-mode: vertical-rl;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #d4af37;
+}
+
+@keyframes contentReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scrollLine {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.4);
+    transform-origin: top;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: scaleY(1);
+    transform-origin: top;
+  }
+}
+
+@media (max-width: 768px) {
+  .video-section {
+    height: 78vh;
+    min-height: 560px;
+  }
+
+  .video-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(8, 7, 6, 0.75),
+        rgba(8, 7, 6, 0.35)
+      );
+  }
+
+  .video-content {
+    width: 90%;
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .video-subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+  }
+
+  .video-content h1 {
+    font-size: clamp(40px, 11vw, 60px);
+    letter-spacing: -1px;
+  }
+
+  .video-description {
+    font-size: 14px;
+    margin: 20px 0 25px;
+  }
+
+  .video-buttons {
+    flex-wrap: wrap;
+  }
+
+  .gold-btn,
+  .outline-btn {
+    min-width: 145px;
+    padding: 12px 18px;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .video-section {
+    height: 75vh;
+    min-height: 520px;
+  }
+
+  .video-content {
+    justify-content: center;
+  }
+
+  .video-content h1 {
+    font-size: 42px;
+  }
+
+  .video-description {
+    max-width: 340px;
+    line-height: 1.6;
+  }
+
+  .video-buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .gold-btn,
+  .outline-btn {
+    width: 160px;
+  }
+}
